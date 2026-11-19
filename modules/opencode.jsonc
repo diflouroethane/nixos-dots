@@ -1,0 +1,49 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "share": "disabled",
+  "autoupdate": false,
+  "experimental": {
+	  "openTelemetry": false
+  },
+  "disabled_providers": [
+	  "openai",
+	  "gemini",
+	  "opencode",
+	  "huggingface",
+	  "gitlab"
+  ],
+  "plugin": [],
+  "mcp": {},
+  "provider": {
+	  "lmstudio": {
+		  "npm": "@ai-sdk/openai-compatible",
+		  "name": "lmstudio (local)",
+		  "options": {
+			  "baseURL": "http://192.168.7.133:1234/v1"
+		  },
+		  "models": {
+			  "google/gemma-4-31b": {},
+			  "ornith-1.5-122b": {},
+			  "nvidia/nemotron-3.5-super-vl": {},
+			  "qwen3.8-flash-next": {},
+			  "meta/muse-glimmer": {},
+			  "qwen/qwen3.8-27b": {},
+			  "google/gemma-4-31b-qat": {},
+			  "kwaipilot_kat-coder-v2.5-dev": {},
+			  "ornith-1.0-35b-mlx": {},
+			  "prism-ml/bonsai-27b": {},
+			  "qwen/qwen3.6-35b-a3b": {}
+		  }
+	  },
+	  "gufo": {
+		  "npm": "@ai-sdk/openai-compatible",
+		  "name": "gufo",
+		  "options": {
+			  "baseURL": "http://192.168.7.173:8080/v1"
+		  },
+		  "models": {
+			  "Qwen3.8 Flash Next": {}
+		  }
+          }
+  }
+}
