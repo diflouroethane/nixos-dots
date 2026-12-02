@@ -90,6 +90,10 @@
       lock = "swaylock";
       now = "date +\"%H:%M:%S on %A, %d of %B.\"";
     };
+    bashrcExtra = ''
+      HISTCONTROL=ignoredups:erasedups
+      shopt -s histappend
+    '';
   };
 
  # programs.noctalia = {

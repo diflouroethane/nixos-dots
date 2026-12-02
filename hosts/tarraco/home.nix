@@ -30,6 +30,8 @@ in {
         strawberry
         blender
         unstable.opencode
+
+        krita
         
     ];
     
